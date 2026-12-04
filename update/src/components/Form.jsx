@@ -34,10 +34,10 @@ export default function Form() {
 
             <div className="form-container">
                 <div className="label">First name:</div>
-                <div><input type="text" name="firstname" value="Bruce" onChange={handleChange}/></div>
+                <div><input type="text" name="firstname" placeholder="Bruce" onChange={handleChange}/></div>
 
                 <div className="label">Last name:</div>
-                <div><input type="text" name="lastname" value="Phillips" onChange={handleChange}/></div>
+                <div><input type="text" name="lastname" placeholder="Phillips" onChange={handleChange}/></div>
 
                 <div className="label">Favorite sport:</div>
                 <div>
